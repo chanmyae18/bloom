@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mental Well-Being </title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4fbf8;
+      color: #1f2d2a;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #b9f0dc, #dff7ff);
+      padding: 18px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #155e63;
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #1f2d2a;
+      font-weight: 600;
+    }
+    .hero {
+      padding: 70px 20px;
+      text-align: center;
+      background: #eefaf5;
+    }
+    .hero h1 {
+      font-size: 2.4rem;
+      margin-bottom: 12px;
+      color: #155e63;
+    }
+    .hero p {
+      max-width: 760px;
+      margin: 0 auto 25px;
+      font-size: 1.05rem;
+    }
+    .hero button {
+      background: #28a37a;
+      color: white;
+      border: none;
+      padding: 14px 24px;
+      border-radius: 10px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #155e63;
+      margin-bottom: 30px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #1f6f78;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      background: #1f6f78;
+      color: white;
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+    form {
+      display: grid;
+      gap: 14px;
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    input, select, textarea {
+      padding: 12px;
+      border: 1px solid #b7d7d4;
+      border-radius: 10px;
+      font-size: 1rem;
+      width: 100%;
+    }
+    .split {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 25px;
+      align-items: start;
+    }
+    .steps li {
+      margin-bottom: 8px;
+    }
+    .audio-box {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    footer {
+      background: #155e63;
+      color: white;
+      text-align: center;
+      padding: 25px 20px;
+      margin-top: 40px;
+    }
+    .small-note {
+      font-size: 0.92rem;
+      color: #4d5c5a;
+    }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.8rem; }
+      header { padding: 15px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">MindBloom</div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#login">Login</a>
+        <a href="#consultation">Consultation</a>
+        <a href="#audio">Audio</a>
+        <a href="#exercise">Exercise</a>
+        <a href="#stress">Stress Tips</a>
+        <a href="#hobbies">Hobbies</a>
+      </div>
+    </nav>
+  </header>
+  <section class="hero" id="home">
+    <h1>Mental Well-Being & Lifestyle Tech</h1>
+    <p>
+      A calm and supportive website where users can book psychology consultations,
+      listen to positive affirmations, practice yoga, learn stress-reduction techniques,
+      and enjoy step-by-step hobbies.
+    </p>
+    <button onclick="document.getElementById('login').scrollIntoView({behavior:'smooth'})">Get Started</button>
+  </section>
+
+  <section>
+    <h2>Main Features</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1:1 Consultation</h3>
+        <p>Book a psychology doctor for a safe and private session.</p>
+      </div>
+      <div class="card">
+        <h3>Positive Audio</h3>
+        <p>Listen to affirmations, relaxing songs, and calming podcasts.</p>
+      </div>
+      <div class="card">
+        <h3>Exercise & Yoga</h3>
+        <p>Follow simple daily movement lessons for beginners.</p>
+      </div>
+      <div class="card">
+        <h3>Stress Reduction</h3>
+        <p>Use breathing, grounding, and journaling techniques.</p>
+      </div>
+      <div class="card">
+        <h3>Easy Hobbies</h3>
+        <p>Try planting and cooking with very simple step-by-step guides.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="login">
+    <h2>Login / Sign Up</h2>
+    <form onsubmit="handleLogin(event)">
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Valid Email Address" required />
+      <input type="password" placeholder="Password" required />
+      <input type="password" placeholder="Confirm Password" required />
+      <button class="btn" type="submit">Create Account</button>
+      <p class="small-note">Users can log in easily with a valid email address to manage bookings and save favorite content.</p>
+    </form>
+  </section>
+
+  <section id="consultation">
+    <h2>Book a Psychology Consultation</h2>
+    <div class="split">
+      <div class="card">
+        <h3>Doctor Profile</h3>
+        <p><strong>Dr. Maya Lin</strong><br>Psychology Doctor</p>
+        <p>Specialties:</p>
+        <ul>
+          <li>Stress management</li>
+          <li>Student mental well-being</li>
+          <li>Anxiety support</li>
+        </ul>
+      </div>
+      <form onsubmit="handleBooking(event)">
+        <select required>
+          <option value="">Select Consultation Type</option>
+          <option>Video Call</option>
+          <option>Audio Call</option>
+          <option>Chat Session</option>
+        </select>
+        <input type="date" required />
+        <select required>
+          <option value="">Choose Time</option>
+          <option>10:00 AM</option>
+          <option>1:00 PM</option>
+          <option>4:00 PM</option>
+          <option>7:00 PM</option>
+        </select>
+        <textarea rows="4" placeholder="Write a short note about your concern"></textarea>
+        <button class="btn" type="submit">Confirm Booking</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="audio">
+    <h2>Positive Affirmations & Relaxing Music</h2>
+    <div class="grid">
+      <div class="audio-box">
+        <h3>Morning Positive Affirmations</h3>
+        <audio controls>
+          <source src="sample-audio.mp3" type="audio/mpeg" />
+        </audio>
+        <p class="small-note">Replace sample-audio.mp3 with your real podcast file.</p>
+      </div>
+      <div class="audio-box">
+        <h3>Relaxing Piano Music</h3>
+        <audio controls>
+          <source src="sample-audio.mp3" type="audio/mpeg" />
+        </audio>
+      </div>
+      <div class="audio-box">
+        <h3>Sleep Calm Podcast</h3>
+        <audio controls>
+          <source src="sample-audio.mp3" type="audio/mpeg" />
+        </audio>
+      </div>
+    </div>
+  </section>
